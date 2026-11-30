@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # CELLWATCH — 病院を守る60秒
 
 **全部止めても、病院は守れない。6項目の証拠から通信の通過／遮断を判断する、60秒のブラウザゲームです。**
@@ -183,3 +185,7 @@ CELLWATCHをルートの作品として維持し、他ブランチの別案も�
 30秒の動画と、終了後に実ページへ自動で切り替わる[発表ページ](presentation/README.md)を同梱しています。[発表セットZIP](presentation/cellwatch-presentation.zip)も利用できます。
 
 制作クレジット: BGM『TACTICAL BREACH : OVERDRIVE』はChatGPT 6 Proと6.1solによる制作。日本語フォントの字形はDotsによる制作で、同梱版の出典とライセンスは[フォント資料](dist/assets/fonts/README.md)を参照してください。
+
+---
+
+**Sponsor:** If this project is useful to you, consider [sponsoring @eightman999](https://github.com/sponsors/eightman999).
